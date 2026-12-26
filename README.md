@@ -1,4 +1,12 @@
-## Hi there 👋
+## ✨ Welcome ✨
+
+Hey! I'm Amanuel.
+
+One of my biggest goals in life is to build JARVIS. Yes, **the JARVIS from Iron Man.**
+
+I'm currently a Computer Science student at Montgomery College, aspiring to become an AI researcher. For now, I'm learning, experimenting, breaking things, and building projects along the way.
+
+If you happen to have any backend development or data analyst opportunities, my DMs are open. *Wink wink.* 😉
 
 <!--
 **homelessAPI/homelessAPI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
