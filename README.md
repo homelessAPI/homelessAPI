@@ -1,10 +1,10 @@
-## ✨ Welcome ✨
+# ✨ Welcome ✨
 
 Hey! I'm Amanuel Alemeyehu.
 
 One of my biggest goals in life is to build JARVIS. Yes, **the JARVIS from Iron Man.**
 
-#🕛 Currently
+##🕛 Currently
 I'm a Computer Science student at Montgomery College, aspiring to become an AI researcher.
 
 #🧑🏽‍💻 Technologies I'm Working With
