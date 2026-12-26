@@ -1,10 +1,29 @@
 ## ✨ Welcome ✨
 
-Hey! I'm Amanuel.
+Hey! I'm Amanuel Alemeyehu.
 
 One of my biggest goals in life is to build JARVIS. Yes, **the JARVIS from Iron Man.**
 
-I'm currently a Computer Science student at Montgomery College, aspiring to become an AI researcher. For now, I'm learning, experimenting, breaking things, and building projects along the way.
+#🕛 Currently
+I'm a Computer Science student at Montgomery College, aspiring to become an AI researcher.
+
+#🧑🏽‍💻 Technologies I'm Working With
+
+**Languages**
+- Python (my first and favorite!)
+-JavaScript
+- SQL
+  
+**Frameworks & Libraries**
+- React
+- FastAPI
+- Flask
+- Pytest
+
+**Tools & Databases**
+- Postman
+- PostgreSQL
+
 
 If you happen to have any backend development or data analyst opportunities, my DMs are open. *Wink wink.* 😉
 
