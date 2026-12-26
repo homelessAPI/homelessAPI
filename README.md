@@ -7,7 +7,7 @@ One of my biggest goals in life is to build JARVIS. Yes, **the JARVIS from Iron 
 ## 🕛 Currently
 I'm a Computer Science student at Montgomery College, aspiring to become an AI researcher.
 
-# 🧑🏽‍💻 Technologies I'm Working With
+## 🧑🏽‍💻 Technologies I'm Working With
 
 **Languages**
 - Python (my first and favorite!)
